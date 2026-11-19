@@ -137,13 +137,13 @@ endif()
 include(FetchContent)
 
 FetchContent_Declare(
-	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG 49b3561cfbb7b323acb6d5acaae1a04ff15d19a4
+	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG 3bfe4432ada4695286883250f7c2a8cd169dffbf
 )
 FetchContent_Declare(
-	bimg GIT_REPOSITORY https://github.com/bkaradzic/bimg.git GIT_TAG 22177183239e18d7af603e6915156371cc38d18d
+	bimg GIT_REPOSITORY https://github.com/bkaradzic/bimg.git GIT_TAG be5ba1e82a6176d57335c4b589beff5be8d1d4b9
 )
 FetchContent_Declare(
-	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG 75eedf1a52b89e787ae08e354e00eebefb165eb6
+	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG e76ecedf90d667c5a5e2a07d65f98bcd39e78f28
 )
 
 foreach(dep IN ITEMS bx bimg bgfx)
