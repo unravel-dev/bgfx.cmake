@@ -75,6 +75,7 @@ bimg_parse_option(BIMG_CONFIG_PARSE_GIF "Enable GIF parsing (empty uses bimg's d
 bimg_parse_option(BIMG_CONFIG_PARSE_HDR "Enable HDR parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_HEIF "Enable HEIF parsing (empty uses bimg's default; requires external libheif)")
 bimg_parse_option(BIMG_CONFIG_PARSE_JPEG "Enable JPEG parsing (empty uses bimg's default)")
+bimg_parse_option(BIMG_CONFIG_PARSE_PFM "Enable PFM parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_PIC "Enable PIC parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_PNG "Enable PNG parsing (empty uses bimg's default)")
 bimg_parse_option(BIMG_CONFIG_PARSE_PNM "Enable PNM parsing (empty uses bimg's default)")
@@ -137,13 +138,13 @@ endif()
 include(FetchContent)
 
 FetchContent_Declare(
-	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG 150eb9fa89d4fdb13154f763517726bd560b67fa
+	bx GIT_REPOSITORY https://github.com/bkaradzic/bx.git GIT_TAG c6b9a68aaf2e255c501aa4e334ae33e3e74a9b44
 )
 FetchContent_Declare(
 	bimg GIT_REPOSITORY https://github.com/bkaradzic/bimg.git GIT_TAG 38ceda5c7778228f976f75900623fb5923b49107
 )
 FetchContent_Declare(
-	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG 06f558e1a3067799b67c26e1a00a774cb27328fd
+	bgfx GIT_REPOSITORY https://github.com/bkaradzic/bgfx.git GIT_TAG b0dfc53a696849269bb7133f4a5a3c712902883c
 )
 
 foreach(dep IN ITEMS bx bimg bgfx)
